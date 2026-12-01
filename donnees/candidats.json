@@ -60,6 +60,11 @@
     "source": "crt.sh (gouv.ci)"
   },
   {
+    "domaine": "admin.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "admingouv2.sndi.ci",
     "parent": "sndi.ci",
     "source": "crt.sh (sndi.ci)"
@@ -205,6 +210,11 @@
     "source": "crt.sh (nic.ci)"
   },
   {
+    "domaine": "autodiscover.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "autodiscover.primature.ci",
     "parent": "primature.ci",
     "source": "crt.sh (primature.ci)"
@@ -228,6 +238,11 @@
     "domaine": "av.gouv.ci",
     "parent": "gouv.ci",
     "source": "crt.sh (gouv.ci)"
+  },
+  {
+    "domaine": "av.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
   },
   {
     "domaine": "backend.admin.sigomap.gouv.ci",
@@ -485,6 +500,11 @@
     "source": "crt.sh (senat.ci)"
   },
   {
+    "domaine": "cryptobox.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "csedge.ansut.ci",
     "parent": "ansut.ci",
     "source": "crt.sh (ansut.ci)"
@@ -608,6 +628,11 @@
     "domaine": "dgpe.gouv.ci",
     "parent": "gouv.ci",
     "source": "crt.sh (gouv.ci)"
+  },
+  {
+    "domaine": "dialin.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
   },
   {
     "domaine": "ditt.interieur.gouv.ci",
@@ -773,6 +798,21 @@
     "domaine": "esign.artci.ci",
     "parent": "artci.ci",
     "source": "crt.sh (artci.ci)"
+  },
+  {
+    "domaine": "espprsrvvskb01.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
+    "domaine": "espprsrvvskb02.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
+    "domaine": "espprsrvvskb03.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
   },
   {
     "domaine": "exploitation.sndi.ci",
@@ -990,6 +1030,11 @@
     "source": "crt.sh (ansut.ci)"
   },
   {
+    "domaine": "intranet.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "investir.tresor.gouv.ci",
     "parent": "gouv.ci",
     "source": "crt.sh (gouv.ci)"
@@ -1110,9 +1155,19 @@
     "source": "crt.sh (gouv.ci)"
   },
   {
+    "domaine": "lyncdiscover.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "lyncdiscover.primature.ci",
     "parent": "primature.ci",
     "source": "crt.sh (primature.ci)"
+  },
+  {
+    "domaine": "lyncdiscoverinternal.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
   },
   {
     "domaine": "mail.ansut.ci",
@@ -1165,6 +1220,11 @@
     "source": "crt.sh (nic.ci)"
   },
   {
+    "domaine": "mail.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "mail.primature.ci",
     "parent": "primature.ci",
     "source": "crt.sh (primature.ci)"
@@ -1180,6 +1240,11 @@
     "source": "crt.sh (sndi.ci)"
   },
   {
+    "domaine": "manager.cryptobox.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "master-dns.ansut.ci",
     "parent": "ansut.ci",
     "source": "crt.sh (ansut.ci)"
@@ -1188,6 +1253,11 @@
     "domaine": "matinalesut.ansut.ci",
     "parent": "ansut.ci",
     "source": "crt.sh (ansut.ci)"
+  },
+  {
+    "domaine": "mcafee-emm.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
   },
   {
     "domaine": "mcp-server-docs.connecte-ma-zone.ansut.ci",
@@ -1210,9 +1280,19 @@
     "source": "crt.sh (ansut.ci)"
   },
   {
+    "domaine": "meet.ansut.ci",
+    "parent": "ansut.ci",
+    "source": "crt.sh (ansut.ci)"
+  },
+  {
     "domaine": "meet.budget.gouv.ci",
     "parent": "budget.gouv.ci",
     "source": "crt.sh (gouv.ci)"
+  },
+  {
+    "domaine": "meet.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
   },
   {
     "domaine": "meet.telecom.gouv.ci",
@@ -1355,6 +1435,11 @@
     "source": "crt.sh (sndi.ci)"
   },
   {
+    "domaine": "oos.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "opendata.tresor.gouv.ci",
     "parent": "gouv.ci",
     "source": "crt.sh (gouv.ci)"
@@ -1373,6 +1458,11 @@
     "domaine": "owa.nic.ci",
     "parent": "nic.ci",
     "source": "crt.sh (nic.ci)"
+  },
+  {
+    "domaine": "panel.connecte-ma-zone.ansut.ci",
+    "parent": "ansut.ci",
+    "source": "crt.sh (ansut.ci)"
   },
   {
     "domaine": "pass-demo.ansut.ci",
@@ -1555,6 +1645,11 @@
     "source": "crt.sh (sndi.ci)"
   },
   {
+    "domaine": "prsrvvcasht01.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "psip.primature.ci",
     "parent": "primature.ci",
     "source": "crt.sh (primature.ci)"
@@ -1720,6 +1815,16 @@
     "source": "crt.sh (gouv.ci)"
   },
   {
+    "domaine": "sfbedge.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
+    "domaine": "sfbpool.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "shareall.sndi.ci",
     "parent": "sndi.ci",
     "source": "crt.sh (sndi.ci)"
@@ -1768,6 +1873,11 @@
     "domaine": "sigfae.fonctionpublique.gouv.ci",
     "parent": "fonctionpublique.gouv.ci",
     "source": "crt.sh (gouv.ci)"
+  },
+  {
+    "domaine": "sigiem.sndi.ci",
+    "parent": "sndi.ci",
+    "source": "crt.sh (sndi.ci)"
   },
   {
     "domaine": "sigmap.gouv.ci",
@@ -1835,9 +1945,19 @@
     "source": "crt.sh (gouv.ci)"
   },
   {
+    "domaine": "sip.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
     "domaine": "sip.primature.ci",
     "parent": "primature.ci",
     "source": "crt.sh (primature.ci)"
+  },
+  {
+    "domaine": "sipexternal.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
   },
   {
     "domaine": "sisa.defense.gouv.ci",
@@ -1853,6 +1973,11 @@
     "domaine": "sitetest.senat.ci",
     "parent": "senat.ci",
     "source": "crt.sh (senat.ci)"
+  },
+  {
+    "domaine": "skypepool.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
   },
   {
     "domaine": "sms.senat.ci",
@@ -1893,6 +2018,16 @@
     "domaine": "standby.nic.ci",
     "parent": "nic.ci",
     "source": "crt.sh (nic.ci)"
+  },
+  {
+    "domaine": "stockage.cryptobox.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
+  },
+  {
+    "domaine": "supervision.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
   },
   {
     "domaine": "support.gouv.ci",
@@ -2083,6 +2218,11 @@
     "domaine": "webconf.gouv.ci",
     "parent": "gouv.ci",
     "source": "crt.sh (gouv.ci)"
+  },
+  {
+    "domaine": "webconf.presidence.ci",
+    "parent": "presidence.ci",
+    "source": "crt.sh (presidence.ci)"
   },
   {
     "domaine": "webdisk.cei.ci",
